@@ -1,4 +1,4 @@
-﻿@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap");
 
 /* ============ TOKENS ============
    Palette borrowed from Jaipur blue pottery and marigold garlands.
@@ -30,7 +30,10 @@ html {
 }
 section {
     scroll-margin-top: 80px;
+    /* set this to your header's height */
 }
+
+
 body {
     font-family: var(--body);
     color: var(--ink);
@@ -38,21 +41,26 @@ body {
     line-height: 1.65;
     overflow-x: clip;
 }
+
 img {
     display: block;
     max-width: 100%;
 }
+
 a {
     color: inherit;
 }
+
 :focus-visible {
     outline: 3px solid var(--cobalt);
     outline-offset: 3px;
     border-radius: 6px;
 }
+
 .skills :focus-visible {
     outline-color: var(--marigold);
 }
+
 /* ============ HEADER ============ */
 header {
     position: sticky;
@@ -68,6 +76,7 @@ header {
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid rgba(14, 27, 77, .08);
 }
+
 .logo {
     display: flex;
     align-items: center;
@@ -85,9 +94,10 @@ header {
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background: var(--marigold); 
+    background: var(--marigold);
     animation: pulse 2.4s ease-in-out infinite;
 }
+
 .nav ul {
     list-style: none;
     display: flex;
@@ -95,9 +105,11 @@ header {
     overflow-x: auto;
     scrollbar-width: none;
 }
+
 .nav ul::-webkit-scrollbar {
     display: none;
 }
+
 .nav a {
     display: block;
     padding: 8px 14px;
@@ -108,10 +120,13 @@ header {
     white-space: nowrap;
     transition: background .25s, color .25s;
 }
+
 .nav a:hover {
     background: rgba(30, 64, 216, .1);
     color: var(--cobalt);
 }
+
+/* last nav item (Contact) is the filled pill */
 .nav li:last-child a {
     background: var(--cobalt);
     color: #fff;
@@ -134,6 +149,7 @@ header {
 }
 
 .hero::before {
+    content: "";
     position: absolute;
     inset: 0;
     z-index: 0;
@@ -142,13 +158,11 @@ header {
     -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent);
     mask-image: linear-gradient(to bottom, #000 40%, transparent);
 }
-
 .hero-left {
     position: relative;
     z-index: 1;
     min-width: 0;
 }
-
 .address {
     display: inline-flex;
     align-items: center;
@@ -175,6 +189,8 @@ header {
     margin: 22px 0 18px;
     animation: fadeUp 1s var(--ease) .25s backwards;
 }
+
+/* !important only because the HTML has an inline colour on this tag */
 .hero-left>h2 {
     font-family: var(--display);
     font-weight: 700;
@@ -211,6 +227,7 @@ header {
     transition: transform .25s var(--ease), background .25s, color .25s, box-shadow .25s;
 }
 
+/* !important only because the HTML has an inline colour on these buttons */
 .button button:first-child {
     background: var(--ink);
     color: #fff !important;
@@ -260,17 +277,20 @@ header {
     color: #fff;
     transform: translateY(-5px) rotate(-8deg);
 }
+/* Hover colours for individual hero icons */
 .icon i.fa-whatsapp:hover {
-    background: #25D366;   
+    background: #25D366;   /* WhatsApp green */
 }
 
 .icon i.fa-github:hover {
-    background: #111111;   
+    background: #111111;   /* GitHub black */
 }
 
 .icon i.fa-envelope:hover {
-    background: #FF8A8A; 
+    background: #FF8A8A;   /* light red */
 }
+
+/* Arch photo */
 .hero-right {
     position: relative;
     width: 100%;
@@ -325,6 +345,7 @@ header {
     transform: scale(1.07);
 }
 
+/* floating HTML5 / CSS3 chips (drawn with pseudo-elements, no extra HTML) */
 .hero-right::before,
 .hero-right::after {
     position: absolute;
@@ -354,6 +375,7 @@ header {
     background: radial-gradient(circle at 20px 50%, var(--cobalt) 0 7px, transparent 8px), var(--white);
 }
 
+/* ============ TICKER (marquee) ============ */
 .marquee {
     background: var(--ink);
     color: #fff;
@@ -617,7 +639,7 @@ header {
     color: rgba(255, 255, 255, .65);
 }
 
-.card-bottom {
+/*.card-bottom {
     display: flex;
     align-items: center;
     gap: 14px;
@@ -646,6 +668,7 @@ header {
     text-align: right;
     color: #fff;
 }
+*/
 
 /* ============ ASSIGNMENTS ============ */
 .Assignment {
@@ -862,7 +885,6 @@ a{
     margin-top: 28px;
 }
 
-/* icon on the left, label above value on the right */
 .info {
     display: grid;
     grid-template-columns: 48px 1fr;
@@ -921,7 +943,7 @@ form {
 form h1 {
     font-family: var(--display);
     font-size: 1.5rem;
-    margin-bottom: 20px;
+      margin-bottom: 20px;
 }
 
 form label {
@@ -1009,26 +1031,11 @@ form textarea:user-invalid {
     }
 }
 
-/* @keyframes grow {
-    from {
-        transform: scaleX(0);
-    }
-}
-
-@keyframes draw {
-    from {
-        transform: scaleY(0);
-    }
-} */
-
 @keyframes expand {
     to {
         transform: scale(1.12) translateX(-2%);
     }
 }
-
-/* Skill bars and the learning-path line fill as they scroll into view
-   (CSS scroll-driven animation; browsers without it play them once on load). */
 @supports (animation-timeline: view()) {
     .progress-bar {
         animation: grow linear both;
@@ -1100,9 +1107,3 @@ form textarea:user-invalid {
         scroll-behavior: auto !important;
     }
 }
-footer { background: var(--ink);
-     color: rgba(255, 255, 255, .8);
-      text-align: center; padding: 36px 24px;
-       font-size: .95rem; }
-footer p + p { margin-top: 4px;
-     color: rgba(255, 255, 255, .55);}
