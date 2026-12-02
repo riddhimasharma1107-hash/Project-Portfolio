@@ -1,2 +1,2 @@
 Project-Portfolio
-https://github.com/riddhimasharma1107-hash/Project-Portfolio
+https://riddhimasharma1107-hash.github.io/Project-Portfolio/
