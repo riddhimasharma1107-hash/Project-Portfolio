@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .con{
+            height: 600px;
+            padding: 0;
+            margin: 0;
+        }
+        .box{
+            height: 600px;
+            width: 25%;
+           /* border:1px solid black;*/
+            flex: 25%;
+        }
+        .con{
+            height: 600px;
+            border: 1px solid black;
+            display: flex;
+        }
+        img{
+            width:100%;
+        }
+        /* Mobile phone layout */
+@media screen and (max-width: 600px) {
+
+    .con {
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .box {
+        width: 50%;
+        flex: 50%;
+        height: auto;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+    @media screen and (max-width: 400px) {
+
+    .box {
+        width: 100%;
+        flex: 100%;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
+        
+    </style>
+</head>
+<body>
+    <h1 align="center"> DYNAMIC GALLERY</h1>
+    <div class="con">
+        <div class="box">
+            <img src="img1.PNG" alt="">
+            <img src="img2.PNG" alt="">
+           <img src="img5.png" alt="">
+           <img src="img3 (3).PNG" alt="">
+        </div>
+        <div class="box">
+            <img src="img3 (3).PNG" alt="">
+            <img src="img1.PNG" alt="">
+            <img src="img5.png"alt="">
+            <img src="img2.PNG" alt="">
+        </div>
+        <div class="box">
+            <img src="img2.PNG" alt="">
+            <img src="img5.png" alt="">
+           <img src="img1.PNG" alt="">
+           <img src="img3 (3).PNG" alt="">
+        </div>
+        <div class="box">
+            <img src="img5.png" alt="">
+            <img src="img1.PNG" alt="">
+            <img src="img3 (3).PNG"alt="">
+            <img src="img2.PNG" alt="">
+        </div>
+        
+    </div>
+   
+</body>
+</html>
+
