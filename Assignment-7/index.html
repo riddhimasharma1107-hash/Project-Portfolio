@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My IFrame | Assignments</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0F766E;
+    color: #30264b;
+}
+
+/* Main Header */
+header {
+    width: 100%;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: lightsteelblue;
+    border-bottom: 1px solid #e9e0ed;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: #25383;
+    font-weight: 700;
+}
+
+.header-text {
+    color: #82768b;
+    font-size: 13px;
+}
+
+/* Main Layout */
+.container {
+    display: flex;
+    gap: 25px;
+    padding: 30px 4%;
+    min-height: calc(100vh - 85px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 270px;
+    flex-shrink: 0;
+    background:lightsteelblue;
+    padding: 25px 18px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(75, 48, 93, 0.07);
+}
+
+.sidebar h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #003153;
+    margin-bottom: 5px;
+}
+
+.sidebar p {
+    font-size: 12px;
+    color: #315B8A;
+    margin-bottom: 25px;
+}
+
+/* Assignment Links */
+.assignment {
+    margin-bottom: 12px;
+}
+
+.assignment a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 12px;
+    text-decoration: none;
+    color: #164E75;
+    background: #F0F8FF;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.number {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: lightblue;
+    color: #gff9df;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.assignment a:hover {
+    background: #0F766E;
+    color: white;
+    transform: translateX(5px);
+}
+
+.assignment a:hover .number {
+    background: #fff9df;
+    color: #134E4A;
+}
+
+/* Right Preview Area */
+.preview {
+    flex: 1;
+    min-width: 0;
+    background: lightsteelblue;
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 8px 25px rgba(75, 48, 93, 0.07);
+    display: flex;
+    flex-direction: column;
+}
+
+.preview-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 5px 18px;
+    border-bottom: 1px solid #eee6f0;
+    margin-bottom: 18px;
+}
+
+.preview-header h2 {
+    font-family: 'Playfair Display', serif;
+    color: #003153;
+    font-size: 25px;
+}
+
+.preview-header span {
+    font-size: 11px;
+    color: #4682B4;
+    background: #F0F8FF;
+    padding: 7px 13px;
+    border-radius: 20px;
+}
+
+.iframe-box {
+    flex: 1;
+    min-height: 550px;
+    overflow: hidden;
+    border: 1px solid #eee5f0;
+    border-radius: 15px;
+    background: #F0F8FF;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 550px;
+    border: none;
+    display: block;
+}
+
+/* Responsive */
+@media(max-width: 800px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .preview {
+        min-height: 600px;
+    }
+
+    .header-text {
+        display: none;
+    }
+}
+
+@media(max-width: 500px) {
+    .logo {
+        font-size: 23px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .preview {
+        padding: 14px;
+    }
+
+    .preview-header h2 {
+        font-size: 21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">My IFrame.</div>
+    <div class="header-text">HTML & CSS | My Practical Assignments</div>
+</header>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>My Assignments</h2>
+        <p>Explore my practical work</p>
+
+        <div class="assignment">
+            <a href="Assignment-1/assignment-1.html" target="Assign">
+                <span class="number">01</span>
+                Assignment 1
+            </a>
+        </div>
+        
+
+        <div class="assignment">
+            <a href="Assignment-2/assignment-2.html" target="Assign">
+                <span class="number">02</span>
+                Assignment 2
+            </a>
+        </div>
+
+        <div class="assignment">
+            <a href="Assignment-3/assignment-3.html" target="Assign">
+                <span class="number">03</span>
+                Assignment 3
+            </a>
+        </div>
+
+        <div class="assignment">
+            <a href="Assignment-4/assignment-4.html" target="Assign">
+                <span class="number">04</span>
+                Assignment 4
+            </a>
+        </div>
+
+        <div class="assignment">
+            <a href="Assignment-5/assignment-5.html" target="Assign">
+                <span class="number">05</span>
+                Assignment 5
+            </a>
+        </div>
+
+        <div class="assignment">
+            <a href="Assignment-6/index.html" target="Assign">
+                <span class="number">06</span>
+                Assignment 6
+            </a>
+        </div>
+
+        <div class="assignment">
+            <a href="Assignment-8/assignment-8.html" target="Assign">
+                <span class="number">08</span>
+                Assignment 8
+            </a>
+        </div>
+
+        <div class="assignment">
+            <a href="Assignment-9/assignment-9.html" target="Assign">
+                <span class="number">09</span>
+                Assignment 9
+            </a>
+        </div>
+
+        <div class="assignment">
+            <a href="Assignment-10/login.html" target="Assign">
+                <span class="number">10</span>
+                Assignment 10
+            </a>
+        </div>
+
+        <div class="assignment">
+            <a href="Assignment-11/assignment-11.html" target="Assign">
+                <span class="number">11</span>
+                Assignment 11
+            </a>
+        </div>
+
+    </div>
+
+    <!-- IFrame Preview -->
+    <div class="preview">
+
+        <div class="preview-header">
+            <h2>IFrame Preview</h2>
+            <span>LIVE PREVIEW</span>
+        </div>
+
+        <div class="iframe-box">
+            <iframe
+                name="Assign"
+                srcdoc="<html><body style='margin:0; height:100vh; display:flex; justify-content:center; align-items:center; background:#faf7fb; font-family:Arial; text-align:center; color:#604477;'><div><h1>Welcome!</h1><p style='color:#95869d;'>Select an assignment to view your work here.</p></div></body></html>">
+            </iframe>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
