@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Fair</title>
+  <style>
+  
+/* UNIVERSAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    width: 100%;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F5EBDD;
+    color: #493426;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* MAIN HEADING */
+h1 {
+    color: #783F27;
+    font-size: 3rem;
+    font-weight: 750;
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    text-shadow: 1px 2px 3px rgba(0,0,0,0.1);
+}
+
+/* SUBTITLE */
+.para {
+    color: #B85C38;
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+/* GOLDEN DECORATIVE LINE */
+.para::after {
+    content: "";
+    display: block;
+    height: 3px;
+    width: 100px;
+    background: #D9A441;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+/* MAIN IMAGE CONTAINER */
+.box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 65px 45px;
+    max-width: 1100px;
+    margin: 45px auto 20px;
+    padding: 15px;
+}
+
+/* INDIVIDUAL CIRCLE CARDS */
+.con {
+    width: 220px;
+    min-height: 275px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.4s ease;
+}
+
+/* CIRCULAR IMAGES */
+.con img {
+    width: 210px;
+    height: 210px;
+    border-radius: 5%;
+    object-fit: cover;
+    border: 6px solid #D9A441;
+    box-shadow: 0 8px 20px rgba(85,52,30,0.20);
+    transition: all 0.4s ease;
+}
+
+/* IMAGE HOVER */
+.con:hover {
+    transform: translateY(-10px);
+}
+
+.con:hover img {
+    border-color: #B85C38;
+    box-shadow: 0 12px 25px rgba(85,52,30,0.30);
+    filter: brightness(1.08);
+}
+
+/* IMAGE TITLES */
+h3 {
+    margin-top: 18px;
+    color: #783F27;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.5;
+    transition: color 0.3s ease;
+    font-family: Georgia, serif;
+}
+
+.con:hover h3 {
+    color: #B85C38;
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 25px 12px;
+    }
+
+    /* MOBILE HEADING */
+    h1 {
+        font-size: 2rem;
+        letter-spacing: 2px;
+        margin-bottom: 10px;
+    }
+
+    /* MOBILE SUBTITLE */
+    .para {
+        font-size: 1rem;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+    }
+
+    /* MOBILE IMAGE GRID */
+    .box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-items: center;
+        align-items: start;
+        gap: 30px 12px;
+        width: 100%;
+        margin: 25px auto 0;
+        padding: 5px;
+    }
+
+    /* MOBILE CIRCLE CARD */
+    .con {
+        width: 100%;
+        min-height: auto;
+    }
+
+    /* MOBILE IMAGES */
+    .con img {
+        width: min(38vw, 155px);
+        height: min(38vw, 155px);
+        border-width: 4px;
+    }
+
+    /* MOBILE TITLES */
+    h3 {
+        font-size: 14px;
+        margin-top: 12px;
+        line-height: 1.5;
+        padding: 0 3px;
+    }
+
+    .con:hover {
+        transform: translateY(-4px);
+    }
+}
+
+
+  </style>
+</head>
+<body>
+  
+    <h1>Pushkar Fair</h1>
+    <p class="para">Camels | Culture | Colors</p>
+    
+    <div class="box">
+        <div class="con" id="c1">
+            <img src="camel.jpg" alt="Camels">
+            <h3>The Majestic Camel Festival</h3>
+        </div>
+        
+        <div class="con" id="c2">
+            <img src="folkmusic.jpg" alt="folk music and dance">
+            <h3>Artistic Delights</h3>
+        </div>
+         <div class="con" id="c4">
+            <img src="swings.jpg" alt="Pushkar Fair Swings">
+            <h3>Carnival Thrills</h3>
+        </div>
+        
+        <div class="con" id="c3">
+            <img src="handcraft.png" alt="Rajasthani Handicrafts">
+            <h3>Traditional Rajasthani Creations</h3>
+        </div>
+
+       
+    </div>
+</body>
+</html>

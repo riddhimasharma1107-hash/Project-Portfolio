@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Index</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+  <style>
+  
+/* UNIVERSAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background-color: #F5EBDD;
+    color: #493426;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    min-height: 150px;
+    background: linear-gradient(
+        120deg,
+        #783F27,
+        #B85C38,
+        #D9A441
+    );
+    color: #FFF8EC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 5px solid #D9A441;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    text-shadow: 2px 3px 5px rgba(0,0,0,0.3);
+}
+
+/* MAIN SECTION */
+section {
+    display: flex;
+    flex: 1;
+    width: 100%;
+    min-height: 500px;
+    padding: 20px;
+    gap: 18px;
+    background-color: #F5EBDD;
+}
+
+/* LEFT NAVIGATION */
+.left {
+    width: 22%;
+    background-color: #EAD7BC;
+    padding: 20px 12px;
+    border-radius: 15px;
+    box-shadow: 04px 12px rgba(80, 48, 25, 0.12);
+}
+
+ul {
+    list-style: none;
+    width: 100%;
+}
+
+li {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 15px 8px;
+    background-color: #B85C38;
+    color: white;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    border: 1px solid #D9A441;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+li:hover {
+    background-color: #783F27;
+    transform: translateX(5px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+/* CENTER CONTENT */
+.center {
+    width: 56%;
+    min-width: 0;
+    background-color: teracotta;
+    border: 3px solid #D9A441;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(80, 48, 25, 0.12);
+}
+
+.center iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    border: none;
+}
+
+/* RIGHT INFORMATION */
+.right {
+    width: 22%;
+    background-color: #EAD7BC;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(80, 48, 25, 0.12);
+}
+
+.right h3 {
+    color: #783F27;
+    font-size: 23px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #D9A441;
+}
+
+.right h4 {
+    color: #B85C38;
+    font-size: 18px;
+    margin: 18px 0 8px;
+}
+
+.right p {
+    color: #493426;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+    min-height: 85px;
+    background-color: #783F27;
+    color: #FFF8EC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    gap: 15px;
+    border-top: 4px solid #D9A441;
+}
+
+footer p {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.icon {
+    display: flex;
+    gap: 22px;
+    color:white;
+}
+
+.icon i {
+    font-size: 21px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.icon i:hover {
+    color: white;
+    transform: translateY(-4px) scale(1.2);
+}
+
+/* TABLET RESPONSIVE DESIGN */
+/*@media screen and (max-width: 992px) {
+
+    header h1 {
+        font-size: 2.8rem;
+    }
+
+    section {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .left {
+        width: 23%;
+        padding: 12px 8px;
+    }
+
+    .center {
+        width: 52%;
+    }
+
+    .right {
+        width: 25%;
+        padding: 15px 8px;
+    }
+
+    li {
+        font-size: 15px;
+    }
+
+    .right h3 {
+        font-size: 19px;
+    }
+
+    .right p {
+        font-size: 14px;
+    }
+}*/
+
+/* MOBILE RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    body {
+        min-height: 100vh;
+    }
+
+    /* MOBILE HEADER */
+    header {
+        min-height: 110px;
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+        letter-spacing: 3px;
+    }
+
+    /* MOBILE MAIN SECTION */
+    section {
+        flex-direction: column;
+        height: auto;
+        min-height: auto;
+        padding: 12px;
+        gap: 15px;
+    }
+
+    /* MOBILE NAVIGATION */
+    .left {
+        width: 100%;
+        height: auto;
+        padding: 12px;
+    }
+
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    li {
+        width: auto;
+        min-width: 105px;
+        margin: 0;
+        padding: 12px 15px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+
+    li:hover {
+        transform: translateY(-3px);
+    }
+
+    /* MOBILE CENTER */
+    .center {
+        width: 100%;
+        height: 500px;
+        min-height: 500px;
+    }
+
+    .center iframe {
+        width: 100%;
+        height: 100%;
+        min-height: 500px;
+    }
+
+    /* MOBILE RIGHT SECTION */
+    .right {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .right h3 {
+        font-size: 21px;
+        margin-bottom: 15px;
+    }
+
+    .right h4 {
+        font-size: 17px;
+        margin: 15px 0 5px;
+    }
+
+    .right p {
+        font-size: 14px;
+    }
+
+    /* MOBILE FOOTER */
+    footer {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 20px 10px;
+        gap: 15px;
+    }
+
+    footer p {
+        font-size: 14px;
+    }
+
+    .icon {
+        justify-content: center;
+        gap: 22px;
+    }
+
+    .icon i {
+        font-size: 20px;
+    }
+}
+
+/* SMALL MOBILE SCREENS 
+@media screen and (max-width: 400px) {
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    li {
+        min-width: 90px;
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .center {
+        height: 420px;
+        min-height: 420px;
+    }
+
+    .center iframe {
+        min-height: 420px;
+    }
+
+    .icon {
+        gap: 16px;
+    }
+}
+
+/* Mobile Phone Layout 
+@media screen and (max-width: 600px) {
+
+    header {
+        min-height: 155px;
+        padding: 25px 16px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .page-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        padding: 14px;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+        padding: 17px;
+    }
+
+    .nav-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px;
+    }
+
+    .nav-list a {
+        padding: 12px 8px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .center {
+        width: 100%;
+        min-height: 520px;
+    }
+
+    .center iframe {
+        width: 100%;
+        height: 65vh;
+        min-height: 520px;
+    }
+
+    .right {
+        display: block;
+    }
+
+    .reach-item {
+        margin-bottom: 13px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        padding: 18px;
+        text-align: center;
+    }
+
+    .social-links {
+        display: flex;
+        justify-content: center;
+        gap: 22px;
+    }
+}*/
+  </style>
+</head>
+<body>
+<header><h1>Pushkar</h1></header>
+
+    <section>
+        <div class="left">
+            <ul>
+                <a href="home1.html" target="home"><li>Home</li></a>
+                <a href="temple1.html" target="home"><li>Temples</li></a>
+                <a href="food1.html" target="home"><li>Foods</li></a>
+                <a href="fair1.html" target="home"><li>Pushkar fair</li></a>
+                <a href="about1.html" target="home"><li>About Us</li></a>
+            </ul>
+        </div>
+        <div class="center">
+            <iframe src="home1.html" frameborder="0" height="100%" width="100%" name="home"></iframe>    </div>
+        <div class="right">
+            <h3>How to Reach</h3>
+            <h4>What?</h4>
+            <p>Pushkar is the city of Temples</p>
+            <h4>Where?</h4>
+            <p>Located in Ajmer Rajasthan</p>
+            <h4>How?</h4>
+            <p>You can Reach by the air, by rail or by car</p>  
+        </div>
+    </section>  
+    <footer>    
+        <p>Pushkar Raj. 2026</p>
+        <div class="icon">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+    </footer>  
+</body>
+</html>

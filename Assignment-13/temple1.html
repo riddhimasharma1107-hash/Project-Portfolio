@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Temple</title>
+  <style>
+
+
+/* ===== UNIVERSAL SETTINGS ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f8eee0, #e9d4b9);
+    color: #493426;
+    padding: 35px 22px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.box {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* ===== MAIN HEADING ===== */
+.box h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: #783f27;
+    text-align: center;
+    margin-bottom: 15px;
+    padding: 22px 10px;
+    border-bottom: 3px solid #c99743;
+    letter-spacing: 1.5px;
+    text-shadow: 1px 2px 3px #d8b995;
+}
+
+/* ===== TEMPLE CARD ===== */
+.con {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 42% 58%;
+    grid-template-rows: auto 1fr;
+    align-items: stretch;
+    background: #fffaf2;
+    border: 1px solid #dfc39e;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(76, 46, 25, 0.13);
+    transition: 0.4s ease;
+}
+
+/* ===== TEMPLE IMAGES ===== */
+.con img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    border-right: 4px solid #c99743;
+    transition: transform 0.4s ease;
+}
+
+/* ===== TEMPLE TITLES ===== */
+.con h3 {
+    grid-column: 2;
+    grid-row: 1;
+    font-family: Georgia, serif;
+    font-size: 26px;
+    color: #974b2d;
+    margin: 25px 25px 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e5c58d;
+}
+
+/* ===== DESCRIPTION CONTAINER ===== */
+.con .bottom {
+    grid-column: 2;
+    grid-row: 2;
+    width: auto;
+    min-height: 120px;
+    height: auto;
+    margin: 0 20px 22px;
+    padding: 15px 18px;
+    background: #f6ead8;
+    border-left: 5px solid #c99743;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(76, 46, 25, 0.08);
+}
+
+/* ===== DESCRIPTION TEXT ===== */
+.con p {
+    font-size: 16px;
+    color: #594638;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* ===== HOVER EFFECT ===== */
+.con:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 13px 28px rgba(76, 46, 25, 0.20);
+    border-color: #c99743;
+}
+
+.con:hover img {
+    transform: scale(1.04);
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 18px 12px;
+    }
+
+    .box {
+        gap: 22px;
+    }
+
+    .box h1 {
+        font-size: 27px;
+        line-height: 1.4;
+        padding: 15px 5px;
+    }
+
+    .con {
+        display: flex;
+        flex-direction: column;
+        padding: 0 0 15px;
+        text-align: center;
+    }
+
+    .con img {
+        width: 100%;
+        height: 230px;
+        border-right: none;
+        border-bottom: 4px solid #c99743;
+    }
+
+    .con h3 {
+        font-size: 22px;
+        margin: 18px 12px 12px;
+        padding-bottom: 10px;
+    }
+
+    .con .bottom {
+        width: auto;
+        min-height: auto;
+        margin: 0 13px 5px;
+        padding: 15px;
+        text-align: left;
+    }
+
+    .con p {
+        font-size: 15px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+    .con:hover {
+        transform: translateY(-3px);
+    }
+}
+
+</style>
+</head>
+<body>
+  <div class="box">
+        <h1>Rich Heritage of Temples in Pushkar</h1>
+        <div class="con">
+            <img src="brahma.jpg" alt="">
+            <h3>Shri Brahma Mandir</h3>
+            <div class="bottom">
+            <p>The Brahma Temple in Pushkar, one of the few dedicated to Lord Brahma in India, is a must-visit. With its striking red spire and white marble structure.</p>
+            </div>
+        </div>
+            <div class="con">
+            <img src="savitrimata.jpg" alt="">
+            <h3>Shree Savitri Mata Mandir</h3>
+            <div class="bottom">
+                <p>Perched on Ratnagiri Hill, this temple dedicated to Goddess Savitri offers panoramic views of Pushkar and the surrounding desert.</p>
+        </div>
+</div>
+        <div class="con" id="bot">
+            <img src="rangji.jpg" alt="">
+            <h3>Rangji Temple</h3>
+            <div class="bottom">
+            <p>A unique temple blending South Indian and Rajasthani architectural styles, dedicated to Lord Rangji (a form of Vishnu).</p>
+        </div>
+      </div>    
+        <div class="con" id="bot">
+            <img src="varaha.jpg" alt="">
+            <h3>Varaha Temple</h3>
+            <div class="bottom">
+            <p>An ancient temple dedicated to Lord Vishnu's boar incarnation. It features beautiful carvings and is one of Pushkar's oldest and most architecturally significant temples.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
