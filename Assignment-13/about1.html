@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>About Us</title>
+  <style>
+  
+/* UNIVERSAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    width: 100%;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F5EBDD;
+    color: #493426;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN CONTAINER */
+.con {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 450px;
+    margin: auto;
+    padding: 55px 45px;
+    text-align: center;
+    background: #FFF9EF;
+    border: 2px solid #E2C9A5;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(85, 52, 30, 0.13);
+}
+
+/* MAIN HEADING */
+h1 {
+    color: #783F27;
+    font-size: 3rem;
+    font-weight: 750;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+/* SUB HEADING */
+h2 {
+    color: #B85C38;
+    font-size: 1.8rem;
+    font-family: Georgia, serif;
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.con h2::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background: #D9A441;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+/* INTRODUCTION */
+.con > p {
+    color: #594638;
+    font-size: 18px;
+    line-height: 2;
+    max-width: 800px;
+    margin: 25px auto 40px;
+    padding: 20px;
+    text-align: justify;
+    background: #F5EBDD;
+    border-left: 5px solid #B85C38;
+    border-radius: 10px;
+}
+
+/* STUDENT CREDIT BOX */
+.box {
+    width: 100%;
+    padding: 25px 20px;
+    margin-top: 30px;
+    background: linear-gradient(
+        120deg,
+        #783F27,
+        #B85C38,
+        #D9A441
+    );
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(85, 52, 30, 0.18);
+    transition: 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(85, 52, 30, 0.25);
+}
+
+/* STUDENT NAME */
+h5 {
+    color: #FFF9EF;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.8;
+    letter-spacing: 1px;
+    padding: 5px;
+}
+
+/* STUDENT DESCRIPTION */
+.box p {
+    color: #FFF3D8;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 10px;
+}
+
+/* TABLET RESPONSIVE */
+@media screen and (max-width: 900px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .con {
+        padding: 40px 25px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .con > p {
+        font-size: 16px;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    /* MOBILE MAIN CONTAINER */
+    .con {
+        width: 100%;
+        min-height: auto;
+        padding: 30px 16px;
+        border-radius: 16px;
+    }
+
+    /* MOBILE HEADING */
+    h1 {
+        font-size: 2rem;
+        letter-spacing: 1px;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+
+    /* MOBILE SUBHEADING */
+    h2 {
+        font-size: 1.4rem;
+        line-height: 1.5;
+        margin-bottom: 18px;
+    }
+
+    .con h2::after {
+        width: 75px;
+        margin: 12px auto;
+    }
+
+    /* MOBILE PARAGRAPH */
+    .con > p {
+        font-size: 15px;
+        line-height: 1.8;
+        text-align: left;
+        padding: 15px;
+        margin: 20px auto 25px;
+        border-left-width: 4px;
+    }
+
+    /* MOBILE CREDIT BOX */
+    .box {
+        margin-top: 22px;
+        padding: 22px 12px;
+        border-radius: 12px;
+    }
+
+    h5 {
+        font-size: 14px;
+        line-height: 1.8;
+        letter-spacing: 0.5px;
+    }
+
+    .box p {
+        font-size: 13px;
+        margin-top: 8px;
+    }
+}
+
+/* EXTRA SMALL MOBILE */
+@media screen and (max-width: 380px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .con {
+        padding: 25px 12px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    .con > p {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    h5 {
+        font-size: 12px;
+    }
+
+    .box p {
+        font-size: 12px;
+    }
+}
+
+  </style>
+</head>
+<body>
+    <div class="con">
+        <h1>About Pushkar</h1>
+        <h2>A Mystical Heritage</h2>
+        <p>Pushkar is one of the most beautiful and culturally rich towns in Rajasthan,
+            India. Located near Ajmer, it is famous for its sacred Pushkar Lake, 
+            ancient temples, vibrant markets, and beautiful desert landscapes.</p>
+        <div class="box">
+            <h5 align="center">DESIGNED WITH CREATIVITY BY RIDDHIMA SHARMA
+BCA STUDENT | DEZYNE ÉCOLE COLLEGE </h5>
+            <p>Passionate about learning, driven by creativity.</p>
+        </div>
+    </div>
+</body>
+</html>
